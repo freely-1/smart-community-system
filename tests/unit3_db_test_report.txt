@@ -1,0 +1,33 @@
+test_10_delete_resident_not_found (__main__.TestResidentCRUD.test_10_delete_resident_not_found)
+测试删除不存在的居民 ... ok
+test_11_validation_errors (__main__.TestResidentCRUD.test_11_validation_errors)
+测试各种验证错误 ... ok
+test_12_get_all_residents (__main__.TestResidentCRUD.test_12_get_all_residents)
+测试获取所有居民 ... ok
+test_13_get_residents_count (__main__.TestResidentCRUD.test_13_get_residents_count)
+测试获取居民数量 ... ok
+test_1_add_resident_success (__main__.TestResidentCRUD.test_1_add_resident_success)
+测试成功新增居民 ... ok
+test_2_add_resident_duplicate (__main__.TestResidentCRUD.test_2_add_resident_duplicate)
+测试重复新增居民 - 应该抛出重复错误 ... ok
+test_3_get_resident_success (__main__.TestResidentCRUD.test_3_get_resident_success)
+测试成功查询居民 ... ok
+test_4_get_resident_not_found (__main__.TestResidentCRUD.test_4_get_resident_not_found)
+测试查询不存在的居民 ... ok
+test_5_update_resident_address_success (__main__.TestResidentCRUD.test_5_update_resident_address_success)
+测试成功更新居民住址 ... ok
+test_6_update_resident_not_found (__main__.TestResidentCRUD.test_6_update_resident_not_found)
+测试更新不存在的居民 ... ok
+test_7_search_residents_success (__main__.TestResidentCRUD.test_7_search_residents_success)
+测试成功搜索居民 ... ok
+test_8_search_residents_no_results (__main__.TestResidentCRUD.test_8_search_residents_no_results)
+测试搜索无结果 ... ok
+test_9_delete_resident_success (__main__.TestResidentCRUD.test_9_delete_resident_success)
+测试成功删除居民 ... ok
+test_complete_workflow (__main__.TestResidentCRUDIntegration.test_complete_workflow)
+测试完整的工作流程 ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.818s
+
+OK
